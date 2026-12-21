@@ -180,7 +180,7 @@ export const routeSeoData: Record<string, RouteSeoData> = {
   },
   '/services': {
     path: '/services',
-    title: 'Our Cleaning Services',
+    title: 'Services & Pricing',
     description:
       "Explore NKP Cleaners’ house and apartment deep cleaning packages and eight individual cleaning services.",
     keywords:
