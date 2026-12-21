@@ -26,7 +26,7 @@ export function CarpetCleaningPage() {
         backgroundVariant="gradient"
       />
 
-      <ServicePricing services={['carpet']} />
+      <ServicePricing id="carpet-pricing" services={['carpet']} />
 
       {/* What We Offer */}
       <section className="bg-white py-20">

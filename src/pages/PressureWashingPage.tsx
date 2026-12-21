@@ -27,7 +27,7 @@ export function PressureWashingPage() {
         showBookingButtons
         backgroundVariant="gradient" />
 
-      <ServicePricing services={['pressure']} />
+      <ServicePricing id="pressure-washing-pricing" services={['pressure']} />
 
 
       {/* Applications */}

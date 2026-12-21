@@ -15,9 +15,9 @@ const pricing = {
 type ServiceKey = keyof typeof pricing;
 
 const detailLinks: Partial<Record<ServiceKey, string>> = {
-  sofa: '/sofa-mattress-cleaning',
-  carpet: '/carpet-cleaning',
-  pressure: '/pressure-washing',
+  sofa: '/sofa-mattress-cleaning#sofa-pricing',
+  carpet: '/carpet-cleaning#carpet-pricing',
+  pressure: '/pressure-washing#pressure-washing-pricing',
   floor: '/floor-restoration#floor-cleaning',
   waxing: '/floor-restoration#floor-waxing',
 };
@@ -31,7 +31,7 @@ interface ServicePricingProps {
 
 export function ServicePricing({ services, id, heading = 'Service pricing', directory = false }: ServicePricingProps) {
   return (
-    <section id={id} aria-label={heading} className="scroll-mt-24 bg-blue-50 py-10">
+    <section id={id} tabIndex={id ? -1 : undefined} aria-label={heading} className="scroll-mt-24 bg-blue-50 py-10">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <h2 className="mb-5 font-heading text-2xl font-bold text-gray-900">{heading}</h2>
         <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
