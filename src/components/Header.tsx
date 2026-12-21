@@ -5,7 +5,6 @@ import { MenuIcon, XIcon } from 'lucide-react';
 const navigation = [
   { label: 'Home', path: '/' },
   { label: 'Services', path: '/services' },
-  { label: 'Cleaning Packages', path: '/home-cleaning' },
   { label: 'Service Areas', path: '/service-areas' },
   { label: 'Contact', path: '/contact' },
 ];
