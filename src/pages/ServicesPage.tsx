@@ -285,7 +285,7 @@ export function ServicesPage() {
 
 
       <HeroSection
-        title={activeCategory ? activeCategory.label : 'Our Cleaning Services'}
+        title={activeCategory ? activeCategory.label : 'Services & Pricing'}
         subtitle={
         activeCategory ?
         activeCategory.description :
