@@ -158,7 +158,7 @@ export function HomeCleaningPage() {
                 'Sweeping & mopping',
                 'Hard-floor washing',
                 'Spot stain treatment',
-                'High-temperature floor sterilization',
+                'High-temperature floor cleaning on suitable surfaces',
               ]}
             />
             <HomeServiceCard
@@ -183,10 +183,10 @@ export function HomeCleaningPage() {
             />
             <HomeServiceCard
               icon={SparklesIcon}
-              title="High-Temperature Sterilization"
+              title="High-Temperature Floor Cleaning"
               items={[
                 'Steam-based floor treatment',
-                'Bacteria & germ reduction',
+                'High-temperature cleaning on suitable floors',
                 'No harsh chemicals required',
                 'Ideal for kitchens & bathrooms',
               ]}

@@ -1,19 +1,19 @@
 import { Link } from 'react-router-dom';
 
 const largeJobCutoff = '2,000 sq. ft.';
-export const largeJobPrice = (rate: number) => `Rs. ${rate} per sq. ft. for jobs over ${largeJobCutoff}`;
-export const smallJobQuote = `For jobs up to ${largeJobCutoff}, request a quote.`;
+export const largeJobPrice = (rate: number) => `From Rs. ${rate} per sq. ft. for jobs over ${largeJobCutoff}`;
+export const smallJobQuote = `${largeJobCutoff} or less: One fixed quote based on the package, site condition and work required.`;
 
 const pricing = {
-  recovery: ['Intensive Home Recovery Cleaning', 'From Rs. 45 per sq. ft. · Minimum Rs. 30,000', 'For long-vacant homes or heavy buildup. Includes the Premium Deep Clean + Floor Wash scope with extra cleaning effort.'],
-  sofa: ['Sofa & Mattress Shampooing', 'Minimum Rs. 22,000', 'Send photos, sofa seating capacity or mattress sizes, and your location for a quote.'],
-  carpet: ['Carpet Shampooing', 'From Rs. 25 per sq. ft. · Minimum Rs. 30,000', 'Final pricing depends on soiling and the type and severity of stains. Send the carpet area, photos and your location.'],
-  pressure: ['Outdoor Pressure Washing', 'Minimum Rs. 30,000', 'Send the approximate area, photos of the surface and your location for a quote.'],
-  floor: ['Floor Cleaning', 'From Rs. 25 per sq. ft. · Minimum Rs. 30,000', 'Send the floor type, approximate area, photos and your location.'],
-  pantry: ['Pantry Cupboard Interior Cleaning', 'Per linear ft: Rs. 800 base · Rs. 1,000 wall · Rs. 1,600 both', 'The combined rate is for matching base and wall cupboard lengths. Washing glassware, dishes and other stored items is quoted separately.'],
-  glass: ['Glass & Window Cleaning', 'From Rs. 22,000', 'Paint marks and hard-water stain removal are quoted separately. Send your location, floors, approximate height, photos and a short video of hard-to-reach areas. Let us know which sides need cleaning and if access may require a ladder or scaffolding.'],
-  waxing: ['Floor Waxing & Buffing', 'Rs. 40 per sq. ft. · Minimum Rs. 30,000', 'We clean and dry the floor, apply your suitable wax or polish, let it dry, then buff. We do not move heavy furniture.'],
-  washroom: ['Washroom Cleaning', 'Minimum Rs. 12,000', 'Send a short video of each washroom and your location. Hard-water stains on shower screens or other glass are quoted separately.'],
+  recovery: ['Intensive Home Recovery Cleaning', 'From Rs. 45 per sq. ft. · Minimum service charge: Rs. 30,000', 'For long-vacant homes or heavy buildup. Includes the Premium Deep Clean + Floor Wash scope with extra cleaning effort. Send your location, approximate floor area and photos of the rooms that need the most attention.'],
+  sofa: ['Sofa & Mattress Shampooing', 'Minimum service charge: Rs. 22,000', 'The total depends on the size, condition and staining. Send photos of each sofa and mattress, including stains, the number of seats per sofa or mattress sizes, and your location.'],
+  carpet: ['Carpet Shampooing', 'From Rs. 25 per sq. ft. · Minimum service charge: Rs. 30,000', 'Final pricing depends on soiling and the type and severity of stains. Send the carpet area, photos and your location.'],
+  pressure: ['Outdoor Pressure Washing', 'Minimum service charge: Rs. 30,000', 'Your quote depends on the area, surface type and amount of buildup. Send your location, approximate area in sq. ft. and a few photos, including any heavily stained areas.'],
+  floor: ['Floor Cleaning', 'From Rs. 25 per sq. ft. · Minimum service charge: Rs. 30,000', 'Send the floor type, approximate area, photos and your location.'],
+  pantry: ['Pantry Cupboard Interior Cleaning', 'Per linear ft: Rs. 800 base · Rs. 1,000 wall · Rs. 1,600 both', 'We measure the cupboards from left to right, not by square footage. Rates cover cupboard interiors only. Washing glassware, dishes or other items stored in the cupboards is not included, but can be added for an extra charge. Send the approximate cupboard lengths, photos and your location.'],
+  glass: ['Glass & Window Cleaning', 'From Rs. 22,000', 'Paint removal is quoted separately based on severity. Hard-water stain removal is quoted separately based on the condition of the glass. Send your location, number of storeys, floors to clean, approximate height of the highest window, photos and a short video of hard-to-reach areas. Tell us whether you need the inside, outside or both sides cleaned, and whether ladders or scaffolding may be needed.'],
+  waxing: ['Floor Waxing & Buffing', 'Rs. 40 per sq. ft. · Minimum service charge: Rs. 30,000', 'We clean and dry the floor, apply the suitable floor wax or polish you provide, let it dry, then buff. The product is not included and we do not move heavy furniture. Send your location, approximate floor area, floor type if known, and photos.'],
+  washroom: ['Washroom Cleaning', 'Minimum service charge: Rs. 12,000', 'Send a short video of each washroom and your location. Hard-water stains on shower screens or other glass are quoted separately.'],
 } as const;
 
 type ServiceKey = keyof typeof pricing;

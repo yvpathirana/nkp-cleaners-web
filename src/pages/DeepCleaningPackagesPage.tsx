@@ -77,7 +77,7 @@ export function DeepCleaningPackagesPage() {
 
       <HeroSection
         title="Deep Cleaning Packages"
-        subtitle="Choose the level of care your space needs. Our deep cleaning packages are designed for complete hygiene, enhanced floor care, and medical-grade sanitization."
+        subtitle="Choose the level of care your space needs. Our deep cleaning packages are designed for complete hygiene, enhanced floor care, and steam and high-touch cleaning."
         showBookingButtons
         backgroundVariant="gradient"
       />
@@ -118,8 +118,7 @@ export function DeepCleaningPackagesPage() {
                 'Bed & sofa vacuuming',
                 'Kitchen external surface cleaning',
                 'Glass & window cleaning',
-                'Floor mopping',
-                'Minimum service charge: Rs. 30,000'
+                'Floor mopping'
               ]}
             />
             <CleaningPackage
@@ -131,20 +130,19 @@ export function DeepCleaningPackagesPage() {
               badge="Most Popular"
               features={[
                 'Everything in Package 1',
-                'Full floor washing',
-                'Enhanced floor care',
-                'Deeper surface treatment'
+                'Full floor washing'
               ]}
             />
             <CleaningPackage
               icon={ShieldCheckIcon}
               title="Package 3"
-              subtitle="Medical Grade Sanitization Deep Clean"
+              subtitle="Deep Clean + Steam & High-Touch Cleaning"
               price={largeJobPrice(55)}
               features={[
                 'Everything in Package 2',
-                'Steam sanitization of mattresses, sofas & upholstery',
-                'Antiseptic wipe-down of high-touch areas'
+                'Steam cleaning of suitable mattresses, sofas and upholstery',
+                'Wipe-down of high-touch areas such as switches and handles',
+                'High-temperature floor cleaning on suitable surfaces'
               ]}
             />
           </div>
@@ -174,7 +172,7 @@ export function DeepCleaningPackagesPage() {
               </li>
               <li className="flex items-start gap-2">
                 <span className="text-brand-primary mt-1">•</span>
-                Please share total floor area (sq.ft.) for an accurate quotation.
+                Please send your location, approximate floor area and a few photos. We’ll confirm one total before booking, including standard transport within our service area.
               </li>
             </ul>
           </motion.div>

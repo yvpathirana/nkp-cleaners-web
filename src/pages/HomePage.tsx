@@ -69,7 +69,7 @@ export function HomePage() {
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
             <ServiceCard
               title="Deep Cleaning Packages"
-              description="Three tailored tiers — Essential, Premium, and Medical Grade Sanitization — for complete home hygiene."
+              description="Three tailored tiers — Essential, Premium, and Steam & High-Touch Cleaning — for complete home hygiene."
               icon={PackageIcon}
               link="/deep-cleaning-packages" />
 

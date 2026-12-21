@@ -111,7 +111,7 @@ const categories: ServiceCategory[] = [
     link: '/home-cleaning'
   },
   {
-    title: 'High-Temperature Floor Sterilization',
+    title: 'High-Temperature Floor Cleaning',
     description:
     'Steam-based high-temperature floor treatment that kills bacteria and sanitizes hard floors without harsh chemicals.',
     icon: SparklesIcon,

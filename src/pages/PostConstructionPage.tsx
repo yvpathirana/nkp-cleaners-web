@@ -105,9 +105,8 @@ export function PostConstructionPage() {
               price={largeJobPrice(25)}
               features={[
                 'Full floor vacuuming & debris clearing',
-                'Thorough floor washing & scrubbing',
-                'Removal of light water-based paint splashes and light tape residue on floors',
-                'Minimum service charge: Rs. 30,000'
+                'Industrial floor washing and scrubbing',
+                'Removal of light water-based paint splashes and light tape residue on floors'
               ]}
             />
             <PostConstructionPackage
@@ -120,10 +119,11 @@ export function PostConstructionPage() {
                 'Removal of construction dust from all accessible surfaces',
                 'Dusting of walls, skirting, doors & door frames',
                 'Glass and window cleaning',
-                'Kitchen area cleaning (countertops, cabinets & exterior)',
+                'Kitchen countertop and cabinet exterior cleaning',
                 'Washroom deep cleaning (tiles, toilets, sinks & fittings)',
                 'Balcony and entrance area cleaning',
-                'Vacuuming, sweeping & standard floor mopping'
+                'Vacuuming, sweeping and standard floor mopping',
+                'Industrial floor scrubbing is not included in Package B'
               ]}
             />
             <PostConstructionPackage
@@ -135,10 +135,7 @@ export function PostConstructionPage() {
               highlight
               badge="Best Value"
               features={[
-                'Everything in Package A',
-                'Everything in Package B',
-                'Complete construction residue cleanup',
-                'Handover-ready, move-in quality finish'
+                'Everything in Packages A and B: full dust and finish cleaning plus industrial floor washing and scrubbing'
               ]}
             />
           </div>
@@ -168,7 +165,7 @@ export function PostConstructionPage() {
               </li>
               <li className="flex items-start gap-2">
                 <span className="text-brand-primary mt-1">•</span>
-                Please share total floor area (sq.ft.) so we can provide an accurate quotation.
+                Please send your location, approximate floor area and a few site photos, especially of any paint or cement marks. We’ll confirm one total before booking, including standard transport within our service area.
               </li>
             </ul>
           </motion.div>
