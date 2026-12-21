@@ -1,4 +1,4 @@
-import { useEffect } from 'react';
+import { useEffect, useLayoutEffect } from 'react';
 import { BrowserRouter, Navigate, Routes, Route, useLocation } from 'react-router-dom';
 import { Header } from './components/Header';
 import { Footer } from './components/Footer';
@@ -19,12 +19,16 @@ import { PostConstructionPage } from './pages/PostConstructionPage';
 import { initGA4, trackPageView } from './utils/analytics';
 
 function ScrollToTop() {
-  const { pathname, hash } = useLocation();
-  useEffect(() => {
+  const { pathname, hash, key } = useLocation();
+  useLayoutEffect(() => {
     const section = hash ? document.getElementById(hash.slice(1)) : null;
-    if (section) section.scrollIntoView();
-    else window.scrollTo(0, 0);
-  }, [pathname, hash]);
+    if (section) {
+      section.scrollIntoView({ block: 'start', behavior: 'instant' });
+      if (section.id === 'service-list') section.focus({ preventScroll: true });
+    } else {
+      window.scrollTo(0, 0);
+    }
+  }, [pathname, hash, key]);
   return null;
 }
 
