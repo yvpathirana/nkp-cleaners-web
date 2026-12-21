@@ -46,7 +46,7 @@ export function Header() {
         </div>
         <div id="mobile-navigation" hidden={!isMobileOpen} className="space-y-1 border-t border-white/10 py-3 lg:hidden">
           {navigation.map(({ label, path }) => (
-            <NavLink key={path} to={path} end={path === '/'} onClick={() => setIsMobileOpen(false)} className={({ isActive }) =>
+            <NavLink key={path} to={path === '/services' ? '/services#service-list' : path} end={path === '/'} onClick={() => setIsMobileOpen(false)} className={({ isActive }) =>
               `block rounded-lg px-4 py-3 text-sm font-medium ${isActive ? 'bg-brand-primary/10 text-brand-primary-light' : 'text-gray-300 hover:bg-white/5 hover:text-white'}`
             }>{label}</NavLink>
           ))}
