@@ -67,7 +67,7 @@ function localBusiness(): object {
       'Deep Cleaning Packages',
       'Essential Home Deep Clean',
       'Premium Deep Clean',
-      'Medical Grade Sanitization Deep Clean',
+      'Deep Clean + Steam & High-Touch Cleaning',
       'House & Apartment Cleaning',
       'General Residential Cleaning',
       'Deep Cleaning',
@@ -384,13 +384,13 @@ export const routeSeoData: Record<string, RouteSeoData> = {
     path: '/deep-cleaning-packages',
     title: 'Deep Cleaning Packages',
     description:
-      'Choose from Essential, Premium, or Medical Grade Sanitization deep cleaning packages by NKP Cleaners in Sri Lanka.',
+      'Choose from Essential, Premium, or Steam & High-Touch Cleaning deep cleaning packages by NKP Cleaners in Sri Lanka.',
     keywords:
       'deep cleaning packages, home deep cleaning, sanitization cleaning, Sri Lanka, NKP Cleaners',
     schemas: [
       serviceSchema(
         'Deep Cleaning Packages',
-        'Essential, Premium, and Medical Grade Sanitization deep cleaning packages.',
+        'Essential, Premium, and Steam & High-Touch Cleaning deep cleaning packages.',
       ),
       breadcrumbs([
         { name: 'Home', path: '/' },

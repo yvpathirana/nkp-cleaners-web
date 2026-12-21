@@ -1,3 +1,4 @@
+import { ServicePricing } from '../components/ServicePricing';
 import { useParams, Link, useNavigate } from 'react-router-dom';
 import { motion, AnimatePresence } from 'framer-motion';
 import type { LucideIcon } from 'lucide-react';
@@ -110,7 +111,7 @@ const categories: ServiceCategory[] = [
     link: '/home-cleaning'
   },
   {
-    title: 'High-Temperature Floor Sterilization',
+    title: 'High-Temperature Floor Cleaning',
     description:
     'Steam-based high-temperature floor treatment that kills bacteria and sanitizes hard floors without harsh chemicals.',
     icon: SparklesIcon,
@@ -292,6 +293,8 @@ export function ServicesPage() {
         }
         backgroundVariant="minimal" />
 
+
+      {!activeCategory && <ServicePricing services={['recovery', 'sofa', 'carpet', 'pressure', 'floor', 'pantry', 'glass', 'waxing', 'washroom']} />}
 
       {/* Category Selector */}
       <section className="bg-white py-12 border-b border-gray-100">

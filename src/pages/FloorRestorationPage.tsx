@@ -1,3 +1,4 @@
+import { ServicePricing } from '../components/ServicePricing';
 import { motion } from 'framer-motion';
 import {
   CheckCircleIcon,
@@ -57,6 +58,8 @@ export function FloorRestorationPage() {
         backgroundVariant="gradient"
       />
 
+      <ServicePricing services={['floor', 'waxing']} />
+
       <section className="bg-gray-50 py-20">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <motion.div
@@ -79,11 +82,11 @@ export function FloorRestorationPage() {
               icon={LayersIcon}
               title="Red Cement Floor Restoration &amp; Polishing"
               description="Ideal for traditional red cement floors that have lost their color, smoothness, or shine over time."
-              price="Rs. 35 per sq.ft."
+              price="Request a quote for restoration"
               steps={[
                 'Deep cleaning of red cement flooring',
                 'Removal of surface dirt and grime',
-                'Application of customer-supplied wax/polish',
+                'Waxing available as a separately quoted service',
                 'Machine polishing for enhanced shine and appearance'
               ]}
             />
@@ -91,11 +94,11 @@ export function FloorRestorationPage() {
               icon={GemIcon}
               title="Titanium Floor Restoration &amp; Polishing"
               description="Restore the reflective finish of titanium flooring with thorough cleaning and professional buffing."
-              price="Rs. 35 per sq.ft."
+              price="Request a quote for restoration"
               steps={[
                 'Deep cleaning of titanium flooring',
                 'Removal of surface dirt and dullness',
-                'Application of customer-supplied wax/polish',
+                'Waxing available as a separately quoted service',
                 'Machine polishing for improved shine and finish'
               ]}
             />

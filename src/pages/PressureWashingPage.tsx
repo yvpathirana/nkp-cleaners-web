@@ -1,3 +1,4 @@
+import { ServicePricing } from '../components/ServicePricing';
 import { motion } from 'framer-motion';
 import {
   WindIcon,
@@ -25,6 +26,8 @@ export function PressureWashingPage() {
         subtitle="Powerful high-pressure cleaning with a 3600 PSI, 4 GPM machine. Blast away years of dirt, grime, mold, and stains from driveways, walls, garages, and outdoor surfaces."
         showBookingButtons
         backgroundVariant="gradient" />
+
+      <ServicePricing services={['pressure']} />
 
 
       {/* Applications */}

@@ -1,3 +1,4 @@
+import { ServicePricing } from '../components/ServicePricing';
 import { motion } from "framer-motion";
 import {
   CheckCircleIcon,
@@ -24,6 +25,8 @@ export function CarpetCleaningPage() {
         showBookingButtons
         backgroundVariant="gradient"
       />
+
+      <ServicePricing services={['carpet']} />
 
       {/* What We Offer */}
       <section className="bg-white py-20">

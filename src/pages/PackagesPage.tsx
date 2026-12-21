@@ -117,7 +117,7 @@ export function PackagesPage() {
             <PackageGroup
               icon={HomeIcon}
               title="Deep Cleaning Packages"
-              description="Complete home hygiene packages that scale from essential surface cleaning to medical-grade sanitization."
+              description="Complete home hygiene packages that scale from essential surface cleaning to steam and high-touch cleaning."
               tiers={[
                 {
                   name: 'Package 1',
@@ -143,12 +143,12 @@ export function PackagesPage() {
                 },
                 {
                   name: 'Package 3',
-                  subtitle: 'Medical Grade Sanitization',
+                  subtitle: 'Steam & High-Touch Cleaning',
                   features: [
                     'Everything in Package 2',
                     'Steam sanitization of mattresses & sofas',
                     'Antiseptic wipe-down of high-touch areas',
-                    'High-temperature floor sterilization'
+                    'High-temperature floor cleaning on suitable surfaces'
                   ]
                 }
               ]}

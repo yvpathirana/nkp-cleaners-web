@@ -1,3 +1,4 @@
+import { largeJobPrice, smallJobQuote } from '../utils/packagePricing';
 import { motion } from 'framer-motion';
 import {
   CheckCircleIcon,
@@ -101,12 +102,11 @@ export function PostConstructionPage() {
               title="Package A"
               subtitle="Surface Recovery &amp; Floor Detailing"
               description="Focused entirely on restoring and detailing post-construction flooring."
-              price="Rs. 25 per sq.ft."
+              price={largeJobPrice(25)}
               features={[
                 'Full floor vacuuming & debris clearing',
-                'Thorough floor washing & scrubbing',
-                'Targeted removal of paint marks, splatters, and light tape residue',
-                'Minimum 1,000 sq.ft.'
+                'Industrial floor washing and scrubbing',
+                'Removal of light water-based paint splashes and light tape residue on floors'
               ]}
             />
             <PostConstructionPackage
@@ -114,16 +114,16 @@ export function PostConstructionPage() {
               title="Package B"
               subtitle="Post-Construction Dust &amp; Finish Clean"
               description="Perfect for general dust removal and full interior cleaning after construction."
-              price="Rs. 28 per sq.ft."
+              price={largeJobPrice(28)}
               features={[
                 'Removal of construction dust from all accessible surfaces',
                 'Dusting of walls, skirting, doors & door frames',
                 'Glass and window cleaning',
-                'Kitchen area cleaning (countertops, cabinets & exterior)',
+                'Kitchen countertop and cabinet exterior cleaning',
                 'Washroom deep cleaning (tiles, toilets, sinks & fittings)',
                 'Balcony and entrance area cleaning',
-                'Vacuuming, sweeping & standard floor mopping',
-                'Minimum 1,000 sq.ft.'
+                'Vacuuming, sweeping and standard floor mopping',
+                'Industrial floor scrubbing is not included in Package B'
               ]}
             />
             <PostConstructionPackage
@@ -131,15 +131,11 @@ export function PostConstructionPage() {
               title="Package C"
               subtitle="Premium Construction Deep Clean &amp; Restoration Finish"
               description="Our most comprehensive package for an absolute spotless, handover-ready finish."
-              price="Rs. 40 per sq.ft."
+              price={largeJobPrice(40)}
               highlight
               badge="Best Value"
               features={[
-                'Everything in Package A',
-                'Everything in Package B',
-                'Complete construction residue cleanup',
-                'Handover-ready, move-in quality finish',
-                'Minimum 1,000 sq.ft.'
+                'Everything in Packages A and B: full dust and finish cleaning plus industrial floor washing and scrubbing'
               ]}
             />
           </div>
@@ -157,11 +153,11 @@ export function PostConstructionPage() {
             <ul className="space-y-2 text-gray-700 text-sm md:text-base leading-relaxed max-w-3xl mx-auto">
               <li className="flex items-start gap-2">
                 <span className="text-brand-primary mt-1">•</span>
-                Minimum order requirement is 1,000 sq.ft. per project.
+                {smallJobQuote}
               </li>
               <li className="flex items-start gap-2">
                 <span className="text-brand-primary mt-1">•</span>
-                Heavy construction debris or extremely severe paint/cement contamination may require a site inspection before final confirmation.
+                Heavy paint splashes may increase the price. Cement buildup, stubborn adhesive or heavy debris may require a site inspection and a separate quote. Furniture cleaning is not included. Paint and hard-water stain removal from glass are quoted separately.
               </li>
               <li className="flex items-start gap-2">
                 <span className="text-brand-primary mt-1">•</span>
@@ -169,7 +165,7 @@ export function PostConstructionPage() {
               </li>
               <li className="flex items-start gap-2">
                 <span className="text-brand-primary mt-1">•</span>
-                Please share total floor area (sq.ft.) so we can provide an accurate quotation.
+                Please send your location, approximate floor area and a few site photos, especially of any paint or cement marks. We’ll confirm one total before booking, including standard transport within our service area.
               </li>
             </ul>
           </motion.div>
