@@ -433,7 +433,7 @@ export function ServicesPage() {
             </div>
           </motion.section> :
 
-        <div key="catalog">
+        <div id="service-list" key="catalog" tabIndex={-1} className="scroll-mt-24">
           <section className="bg-white py-10">
             <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
               <div className="rounded-2xl border border-blue-100 bg-blue-50 p-6 sm:p-8">
