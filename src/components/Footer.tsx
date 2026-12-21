@@ -68,7 +68,7 @@ export function Footer() {
               </li>
               <li>
                 <Link
-                  to="/packages"
+                  to="/home-cleaning"
                   className="text-gray-400 hover:text-brand-primary text-sm transition-colors">
 
                   Cleaning Packages

@@ -441,7 +441,7 @@ export function ServicesPage() {
                 <p className="mt-2 max-w-2xl text-gray-700">
                   Compare options for lived-in homes, long-vacant homes and properties after building or renovation.
                 </p>
-                <Link to="/packages" className="mt-4 inline-block font-semibold text-brand-primary underline">
+                <Link to="/home-cleaning" className="mt-4 inline-block font-semibold text-brand-primary underline">
                   Compare cleaning packages
                 </Link>
               </div>

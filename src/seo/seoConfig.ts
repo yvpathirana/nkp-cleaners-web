@@ -289,19 +289,19 @@ export const routeSeoData: Record<string, RouteSeoData> = {
   },
   '/home-cleaning': {
     path: '/home-cleaning',
-    title: 'Home & Apartment Cleaning Services',
+    title: 'House & Apartment Deep Cleaning Packages',
     description:
-      'Expert home and apartment cleaning in Sri Lanka. General, deep, move-in/out cleaning by NKP Cleaners. Book your service today.',
+      'Compare house and apartment cleaning options: home deep cleaning, intensive home recovery and post-construction packages.',
     keywords:
-      'home cleaning, apartment cleaning, deep cleaning, move-in cleaning, residential cleaning, Sri Lanka',
+      'cleaning packages, deep cleaning packages, intensive home recovery cleaning, post construction cleaning packages, Sri Lanka, NKP Cleaners',
     schemas: [
       serviceSchema(
-        'Home and Apartment Cleaning',
-        'Residential cleaning services including general, deep, and move-in/move-out cleaning.',
+        'Cleaning Packages',
+        'Cleaning packages for lived-in homes, long-vacant properties and homes after renovation or construction.',
       ),
       breadcrumbs([
         { name: 'Home', path: '/' },
-        { name: 'Home & Apartment Cleaning', path: '/home-cleaning' },
+        { name: 'House & Apartment Deep Cleaning', path: '/home-cleaning' },
       ]),
     ],
   },
@@ -410,24 +410,6 @@ export const routeSeoData: Record<string, RouteSeoData> = {
       breadcrumbs([
         { name: 'Home', path: '/' },
         { name: 'Post-Construction Cleaning', path: '/post-construction-cleaning' },
-      ]),
-    ],
-  },
-  '/packages': {
-    path: '/packages',
-    title: 'House & Apartment Deep Cleaning Packages',
-    description:
-      'Compare house and apartment cleaning options: home deep cleaning, intensive home recovery and post-construction packages.',
-    keywords:
-      'cleaning packages, deep cleaning packages, intensive home recovery cleaning, post construction cleaning packages, Sri Lanka, NKP Cleaners',
-    schemas: [
-      serviceSchema(
-        'Cleaning Packages',
-        'Cleaning packages for lived-in homes, long-vacant properties and homes after renovation or construction.',
-      ),
-      breadcrumbs([
-        { name: 'Home', path: '/' },
-        { name: 'Packages', path: '/packages' },
       ]),
     ],
   },

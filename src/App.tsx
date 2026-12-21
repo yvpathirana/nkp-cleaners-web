@@ -1,5 +1,5 @@
 import { useEffect } from 'react';
-import { BrowserRouter, Routes, Route, useLocation } from 'react-router-dom';
+import { BrowserRouter, Navigate, Routes, Route, useLocation } from 'react-router-dom';
 import { Header } from './components/Header';
 import { Footer } from './components/Footer';
 import { FloatingButtons } from './components/FloatingButtons';
@@ -16,7 +16,6 @@ import { AreaPage } from './pages/AreaPage';
 import { DeepCleaningPackagesPage } from './pages/DeepCleaningPackagesPage';
 import { FloorRestorationPage } from './pages/FloorRestorationPage';
 import { PostConstructionPage } from './pages/PostConstructionPage';
-import { PackagesPage } from './pages/PackagesPage';
 import { initGA4, trackPageView } from './utils/analytics';
 
 function ScrollToTop() {
@@ -65,7 +64,7 @@ export function App() {
             <Route path="/deep-cleaning-packages" element={<DeepCleaningPackagesPage />} />
             <Route path="/floor-restoration" element={<FloorRestorationPage />} />
             <Route path="/post-construction-cleaning" element={<PostConstructionPage />} />
-            <Route path="/packages" element={<PackagesPage />} />
+            <Route path="/packages" element={<Navigate to="/home-cleaning" replace />} />
             <Route path="/service-areas" element={<ServiceAreasPage />} />
             <Route path="/service-areas/:areaSlug" element={<AreaPage />} />
             <Route path="/contact" element={<ContactPage />} />

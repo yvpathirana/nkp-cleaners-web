@@ -68,7 +68,7 @@ export function HomePage() {
               title="House & Apartment Deep Cleaning"
               description="Compare packages for lived-in or long-vacant homes."
               icon={PackageIcon}
-              link="/packages" />
+              link="/home-cleaning" />
             <ServiceCard
               title="Post-Construction Cleaning"
               description="Cleaning after building or renovation, from floor-only work to a full cleanup."
