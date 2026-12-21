@@ -1,3 +1,4 @@
+import { ServicePricing } from '../components/ServicePricing';
 import { motion } from 'framer-motion';
 import {
   CheckCircleIcon,
@@ -23,6 +24,8 @@ export function SofaMattressCleaningPage() {
         subtitle="Breathe new life into your furniture and bedding. Our deep cleaning removes stains, odors, dust mites, and allergens for a healthier home."
         showBookingButtons
         backgroundVariant="gradient" />
+
+      <ServicePricing services={['sofa']} />
 
 
       {/* Services */}

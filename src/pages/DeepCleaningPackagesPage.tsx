@@ -1,3 +1,4 @@
+import { ServicePricing, largeJobPrice, smallJobQuote } from '../components/ServicePricing';
 import { motion } from 'framer-motion';
 import type { LucideIcon } from 'lucide-react';
 import {
@@ -81,6 +82,8 @@ export function DeepCleaningPackagesPage() {
         backgroundVariant="gradient"
       />
 
+      <ServicePricing services={['recovery']} />
+
       {/* Packages */}
       <section className="bg-gray-50 py-20">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -105,7 +108,7 @@ export function DeepCleaningPackagesPage() {
               icon={HomeIcon}
               title="Package 1"
               subtitle="Essential Home Deep Clean"
-              price="Rs. 22 per sq.ft."
+              price={largeJobPrice(22)}
               features={[
                 'Cobweb removal',
                 'Washroom cleaning',
@@ -116,36 +119,32 @@ export function DeepCleaningPackagesPage() {
                 'Kitchen external surface cleaning',
                 'Glass & window cleaning',
                 'Floor mopping',
-                'Minimum 1,000 sq.ft.'
+                'Minimum service charge: Rs. 30,000'
               ]}
             />
             <CleaningPackage
               icon={DropletIcon}
               title="Package 2"
               subtitle="Premium Deep Clean + Floor Wash"
-              price="Rs. 35 per sq.ft."
+              price={largeJobPrice(35)}
               highlight
               badge="Most Popular"
               features={[
                 'Everything in Package 1',
                 'Full floor washing',
                 'Enhanced floor care',
-                'Deeper surface treatment',
-                'Minimum 1,000 sq.ft.'
+                'Deeper surface treatment'
               ]}
             />
             <CleaningPackage
               icon={ShieldCheckIcon}
               title="Package 3"
               subtitle="Medical Grade Sanitization Deep Clean"
-              price="Rs. 55 per sq.ft."
+              price={largeJobPrice(55)}
               features={[
                 'Everything in Package 2',
                 'Steam sanitization of mattresses, sofas & upholstery',
-                'Antiseptic wipe-down of high-touch areas',
-                'High-temperature floor sterilization',
-                '99.9% bacteria reduction',
-                'Minimum 1,000 sq.ft.'
+                'Antiseptic wipe-down of high-touch areas'
               ]}
             />
           </div>
@@ -163,11 +162,11 @@ export function DeepCleaningPackagesPage() {
             <ul className="space-y-2 text-gray-700 text-sm md:text-base leading-relaxed max-w-3xl mx-auto">
               <li className="flex items-start gap-2">
                 <span className="text-brand-primary mt-1">•</span>
-                Minimum order requirement is 1,000 sq.ft. per project.
+                {smallJobQuote}
               </li>
               <li className="flex items-start gap-2">
                 <span className="text-brand-primary mt-1">•</span>
-                Heavy stains or specialized cleaning requirements may require a site inspection before confirmation.
+                Hard-water stains on glass are quoted separately. Heavy stains or specialized cleaning may require a site inspection.
               </li>
               <li className="flex items-start gap-2">
                 <span className="text-brand-primary mt-1">•</span>

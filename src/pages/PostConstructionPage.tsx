@@ -1,3 +1,4 @@
+import { largeJobPrice, smallJobQuote } from '../components/ServicePricing';
 import { motion } from 'framer-motion';
 import {
   CheckCircleIcon,
@@ -101,12 +102,12 @@ export function PostConstructionPage() {
               title="Package A"
               subtitle="Surface Recovery &amp; Floor Detailing"
               description="Focused entirely on restoring and detailing post-construction flooring."
-              price="Rs. 25 per sq.ft."
+              price={largeJobPrice(25)}
               features={[
                 'Full floor vacuuming & debris clearing',
                 'Thorough floor washing & scrubbing',
-                'Targeted removal of paint marks, splatters, and light tape residue',
-                'Minimum 1,000 sq.ft.'
+                'Removal of light water-based paint splashes and light tape residue on floors',
+                'Minimum service charge: Rs. 30,000'
               ]}
             />
             <PostConstructionPackage
@@ -114,7 +115,7 @@ export function PostConstructionPage() {
               title="Package B"
               subtitle="Post-Construction Dust &amp; Finish Clean"
               description="Perfect for general dust removal and full interior cleaning after construction."
-              price="Rs. 28 per sq.ft."
+              price={largeJobPrice(28)}
               features={[
                 'Removal of construction dust from all accessible surfaces',
                 'Dusting of walls, skirting, doors & door frames',
@@ -122,8 +123,7 @@ export function PostConstructionPage() {
                 'Kitchen area cleaning (countertops, cabinets & exterior)',
                 'Washroom deep cleaning (tiles, toilets, sinks & fittings)',
                 'Balcony and entrance area cleaning',
-                'Vacuuming, sweeping & standard floor mopping',
-                'Minimum 1,000 sq.ft.'
+                'Vacuuming, sweeping & standard floor mopping'
               ]}
             />
             <PostConstructionPackage
@@ -131,15 +131,14 @@ export function PostConstructionPage() {
               title="Package C"
               subtitle="Premium Construction Deep Clean &amp; Restoration Finish"
               description="Our most comprehensive package for an absolute spotless, handover-ready finish."
-              price="Rs. 40 per sq.ft."
+              price={largeJobPrice(40)}
               highlight
               badge="Best Value"
               features={[
                 'Everything in Package A',
                 'Everything in Package B',
                 'Complete construction residue cleanup',
-                'Handover-ready, move-in quality finish',
-                'Minimum 1,000 sq.ft.'
+                'Handover-ready, move-in quality finish'
               ]}
             />
           </div>
@@ -157,7 +156,7 @@ export function PostConstructionPage() {
             <ul className="space-y-2 text-gray-700 text-sm md:text-base leading-relaxed max-w-3xl mx-auto">
               <li className="flex items-start gap-2">
                 <span className="text-brand-primary mt-1">•</span>
-                Minimum order requirement is 1,000 sq.ft. per project.
+                {smallJobQuote}
               </li>
               <li className="flex items-start gap-2">
                 <span className="text-brand-primary mt-1">•</span>

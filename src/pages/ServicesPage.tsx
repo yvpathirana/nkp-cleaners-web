@@ -1,3 +1,4 @@
+import { ServicePricing } from '../components/ServicePricing';
 import { useParams, Link, useNavigate } from 'react-router-dom';
 import { motion, AnimatePresence } from 'framer-motion';
 import type { LucideIcon } from 'lucide-react';
@@ -292,6 +293,8 @@ export function ServicesPage() {
         }
         backgroundVariant="minimal" />
 
+
+      {!activeCategory && <ServicePricing services={['recovery', 'sofa', 'carpet', 'pressure', 'floor', 'pantry', 'glass', 'waxing', 'washroom']} />}
 
       {/* Category Selector */}
       <section className="bg-white py-12 border-b border-gray-100">
