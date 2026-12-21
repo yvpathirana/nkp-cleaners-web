@@ -8,20 +8,20 @@ import { BookingCTA } from '../components/BookingCTA';
 
 const packageChoices = [
   {
-    title: 'Home Deep Cleaning',
-    description: 'For a lived-in home that needs a thorough clean. Compare Essential, Premium with Floor Wash, and Steam & High-Touch Cleaning.',
+    title: 'Home & Apartment Deep Cleaning',
+    description: 'Your home is in regular use and needs a thorough clean.',
     icon: HomeIcon,
     link: '/deep-cleaning-packages',
   },
   {
     title: 'Intensive Home Recovery Cleaning',
-    description: 'For a home that has been vacant for a long time or has heavy buildup and needs more work than a standard deep clean.',
+    description: 'Your home has been vacant for a long time or has heavy dust, dirt or grime buildup.',
     icon: SparklesIcon,
     link: '/deep-cleaning-packages#home-recovery',
   },
   {
     title: 'Post-Construction Cleaning',
-    description: 'For dust and residue after building or renovation. Compare floor-only cleaning, dust and finish cleaning, and the combined package.',
+    description: 'Your home needs cleaning after building or renovation work.',
     icon: HardHatIcon,
     link: '/post-construction-cleaning',
   },
@@ -33,7 +33,7 @@ export function PackagesPage() {
       <SEOHead data={routeSeoData['/packages']} />
       <HeroSection
         title="House & Apartment Deep Cleaning Packages"
-        subtitle="Is your home lived in, long-vacant, or newly renovated? Start with the option that fits."
+        subtitle="Which best describes your home?"
         backgroundVariant="gradient"
       />
       <section className="bg-white py-12" aria-label="Choose a cleaning package">
@@ -41,7 +41,7 @@ export function PackagesPage() {
           <div className="grid gap-5 md:grid-cols-3">
             {packageChoices.map((item) => <ServiceCard key={item.title} {...item} />)}
           </div>
-          <p className="mt-8 text-center text-gray-700">
+          <p className="mt-8 text-center text-gray-700">Not sure? Send us a few photos and we’ll help you choose.</p>\n          <p className="mt-3 text-center text-gray-700">
             Only need a sofa, washroom, floor or something else cleaned?{' '}
             <Link to="/services#individual-services" className="font-semibold text-brand-primary underline">
               See individual services
