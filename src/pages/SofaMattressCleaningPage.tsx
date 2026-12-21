@@ -25,7 +25,7 @@ export function SofaMattressCleaningPage() {
         showBookingButtons
         backgroundVariant="gradient" />
 
-      <ServicePricing services={['sofa']} />
+      <ServicePricing id="sofa-pricing" services={['sofa']} />
 
 
       {/* Services */}

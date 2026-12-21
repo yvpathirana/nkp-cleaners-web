@@ -44,9 +44,9 @@ export function Header() {
             {isMobileOpen ? <XIcon size={24} /> : <MenuIcon size={24} />}
           </button>
         </div>
-        <div id="mobile-navigation" hidden={!isMobileOpen} className="space-y-1 border-t border-white/10 py-3 lg:hidden">
+        <div id="mobile-navigation" hidden={!isMobileOpen} className="absolute inset-x-0 top-full max-h-[calc(100dvh-4rem)] space-y-1 overflow-y-auto overscroll-contain border-t border-white/10 bg-brand-dark px-4 py-3 md:max-h-[calc(100dvh-5rem)] lg:hidden">
           {navigation.map(({ label, path }) => (
-            <NavLink key={path} to={path} end={path === '/'} onClick={() => setIsMobileOpen(false)} className={({ isActive }) =>
+            <NavLink key={path} to={path === '/services' ? '/services#service-list' : path} end={path === '/'} onClick={() => setIsMobileOpen(false)} className={({ isActive }) =>
               `block rounded-lg px-4 py-3 text-sm font-medium ${isActive ? 'bg-brand-primary/10 text-brand-primary-light' : 'text-gray-300 hover:bg-white/5 hover:text-white'}`
             }>{label}</NavLink>
           ))}

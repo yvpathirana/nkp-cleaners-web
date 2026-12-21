@@ -11,7 +11,7 @@ const packageChoices = [
     title: 'Home & Apartment Deep Cleaning',
     description: 'Your home is in regular use and needs a thorough clean.',
     icon: HomeIcon,
-    link: '/deep-cleaning-packages',
+    link: '/deep-cleaning-packages#home-deep-cleaning',
   },
   {
     title: 'Intensive Home Recovery Cleaning',
@@ -23,7 +23,7 @@ const packageChoices = [
     title: 'Post-Construction Cleaning',
     description: 'Your home needs cleaning after building or renovation work.',
     icon: HardHatIcon,
-    link: '/post-construction-cleaning',
+    link: '/post-construction-cleaning#post-construction-packages',
   },
 ];
 
@@ -36,7 +36,7 @@ export function HomeCleaningPage() {
         subtitle="Which best describes your home?"
         backgroundVariant="gradient"
       />
-      <section className="bg-white py-12" aria-label="Choose a cleaning package">
+      <section id="home-cleaning-choices" tabIndex={-1} className="scroll-mt-24 bg-white py-12" aria-label="Choose a cleaning package">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="grid gap-5 md:grid-cols-3">
             {packageChoices.map((item) => <ServiceCard key={item.title} {...item} />)}
