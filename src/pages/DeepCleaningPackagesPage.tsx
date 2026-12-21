@@ -83,7 +83,7 @@ export function DeepCleaningPackagesPage() {
         backgroundVariant="gradient"
       />
 
-      <ServicePricing services={['recovery']} />
+
 
       {/* Packages */}
       <section className="bg-gray-50 py-20">
@@ -245,6 +245,7 @@ export function DeepCleaningPackagesPage() {
         </div>
       </section>
 
+      <ServicePricing id="home-recovery" heading="For long-vacant homes" services={['recovery']} />
       <BookingCTA />
     </>
   );

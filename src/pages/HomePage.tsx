@@ -1,14 +1,11 @@
 import { motion } from 'framer-motion';
 import {
-  BuildingIcon,
-  HomeIcon,
   ShieldCheckIcon,
   ClockIcon,
   UsersIcon,
   AwardIcon,
   WashingMachineIcon,
   PackageIcon,
-  GemIcon,
   HardHatIcon
 } from 'lucide-react';
 import { SEOHead } from '../components/SEOHead';
@@ -68,41 +65,20 @@ export function HomePage() {
 
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
             <ServiceCard
-              title="Deep Cleaning Packages"
-              description="Three tailored tiers — Essential, Premium, and Steam & High-Touch Cleaning — for complete home hygiene."
+              title="House & Apartment Deep Cleaning"
+              description="Compare packages for lived-in or long-vacant homes."
               icon={PackageIcon}
-              link="/deep-cleaning-packages" />
-
-            <ServiceCard
-              title="House & Apartment Cleaning"
-              description="General, deep, kitchen, washroom, glass, floor, and sanitization cleaning for homes and apartments."
-              icon={HomeIcon}
               link="/home-cleaning" />
-
-            <ServiceCard
-              title="Office & Commercial Cleaning"
-              description="Regular and deep cleaning for offices, common areas, staircases, lifts, glass partitions, and exterior perimeters."
-              icon={BuildingIcon}
-              link="/office-cleaning" />
-
-            <ServiceCard
-              title="Floor Restoration & Polishing"
-              description="Red cement and titanium floor deep cleaning, wax/polish application, and machine polishing."
-              icon={GemIcon}
-              link="/floor-restoration" />
-
             <ServiceCard
               title="Post-Construction Cleaning"
-              description="Construction dust removal, debris clearing, paint and adhesive removal, and handover-ready finishing."
+              description="Cleaning after building or renovation, from floor-only work to a full cleanup."
               icon={HardHatIcon}
               link="/post-construction-cleaning" />
-
             <ServiceCard
-              title="Sofa, Mattress & Carpet Cleaning"
-              description="Dry vacuuming, chemical treatment, wet extraction, steam sanitization, and deep stain removal."
+              title="Individual Cleaning Services"
+              description="Need one thing cleaned? Browse services for sofas, carpets, floors, windows, washrooms and more."
               icon={WashingMachineIcon}
-              link="/sofa-mattress-cleaning" />
-
+              link="/services#individual-services" />
           </div>
         </div>
       </section>

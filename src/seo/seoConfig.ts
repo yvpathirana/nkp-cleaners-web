@@ -63,36 +63,15 @@ function localBusiness(): object {
       },
     })),
     serviceType: [
-      'Cleaning Packages',
-      'Deep Cleaning Packages',
-      'Essential Home Deep Clean',
-      'Premium Deep Clean',
-      'Deep Clean + Steam & High-Touch Cleaning',
-      'House & Apartment Cleaning',
-      'General Residential Cleaning',
-      'Deep Cleaning',
-      'Kitchen Cleaning',
+      'House & Apartment Deep Cleaning',
+      'Sofa & Mattress Shampooing',
+      'Carpet Shampooing',
+      'Outdoor Pressure Washing',
+      'Floor Cleaning',
+      'Pantry Cupboard Interior Cleaning',
+      'Glass & Window Cleaning',
+      'Floor Waxing',
       'Washroom Cleaning',
-      'Glass and Window Cleaning',
-      'Office & Commercial Cleaning',
-      'Staircase Cleaning',
-      'Lift Cleaning',
-      'Industrial Cleaning',
-      'Warehouse Cleaning',
-      'Sofa & Upholstery Cleaning',
-      'Mattress Cleaning',
-      'Carpet Cleaning',
-      'Pressure Washing',
-      'Driveway Pressure Washing',
-      'Wall Pressure Washing',
-      'Garage Cleaning',
-      'Floor Cleaning & Machine Scrubbing',
-      'Tile Cleaning & Buffing',
-      'Floor Restoration & Polishing',
-      'Red Cement Floor Restoration',
-      'Titanium Floor Restoration',
-      'Post-Construction Cleaning',
-      'Eco-Friendly Cleaning',
     ],
   };
 }
@@ -201,11 +180,11 @@ export const routeSeoData: Record<string, RouteSeoData> = {
   },
   '/services': {
     path: '/services',
-    title: 'Our Cleaning Services',
+    title: 'Services & Pricing',
     description:
-      "Explore NKP Cleaners' full range of professional cleaning services in Sri Lanka: residential, commercial, industrial, and specialized cleaning.",
+      "Explore NKP Cleaners’ house and apartment deep cleaning packages and eight individual cleaning services.",
     keywords:
-      'cleaning services, residential cleaning, commercial cleaning, industrial cleaning, carpet cleaning, pressure washing, Sri Lanka',
+      'cleaning services, home deep cleaning, sofa shampooing, carpet cleaning, pressure washing, floor cleaning, Sri Lanka',
     schemas: [
       serviceSchema('Cleaning Services', 'Professional cleaning services in Sri Lanka.'),
       breadcrumbs([
@@ -310,19 +289,19 @@ export const routeSeoData: Record<string, RouteSeoData> = {
   },
   '/home-cleaning': {
     path: '/home-cleaning',
-    title: 'Home & Apartment Cleaning Services',
+    title: 'House & Apartment Deep Cleaning Packages',
     description:
-      'Expert home and apartment cleaning in Sri Lanka. General, deep, move-in/out cleaning by NKP Cleaners. Book your service today.',
+      'Compare house and apartment cleaning options: home deep cleaning, intensive home recovery and post-construction packages.',
     keywords:
-      'home cleaning, apartment cleaning, deep cleaning, move-in cleaning, residential cleaning, Sri Lanka',
+      'cleaning packages, deep cleaning packages, intensive home recovery cleaning, post construction cleaning packages, Sri Lanka, NKP Cleaners',
     schemas: [
       serviceSchema(
-        'Home and Apartment Cleaning',
-        'Residential cleaning services including general, deep, and move-in/move-out cleaning.',
+        'Cleaning Packages',
+        'Cleaning packages for lived-in homes, long-vacant properties and homes after renovation or construction.',
       ),
       breadcrumbs([
         { name: 'Home', path: '/' },
-        { name: 'Home & Apartment Cleaning', path: '/home-cleaning' },
+        { name: 'House & Apartment Deep Cleaning', path: '/home-cleaning' },
       ]),
     ],
   },
@@ -400,19 +379,19 @@ export const routeSeoData: Record<string, RouteSeoData> = {
   },
   '/floor-restoration': {
     path: '/floor-restoration',
-    title: 'Floor Restoration & Polishing',
+    title: 'Floor Cleaning & Waxing',
     description:
-      'Red cement and titanium floor restoration, polishing, and machine buffing services by NKP Cleaners in Sri Lanka.',
+      'Floor cleaning, waxing and machine buffing by NKP Cleaners. Compare prices and request a quote.',
     keywords:
-      'floor restoration, floor polishing, red cement floor polishing, titanium floor polishing, Sri Lanka, NKP Cleaners',
+      'floor cleaning, floor waxing, machine buffing, Sri Lanka, NKP Cleaners',
     schemas: [
       serviceSchema(
-        'Floor Restoration and Polishing',
-        'Red cement and titanium floor deep cleaning, wax/polish application, and machine polishing.',
+        'Floor Cleaning and Waxing',
+        'Floor cleaning and buffing, with wax or polish supplied by the customer.',
       ),
       breadcrumbs([
         { name: 'Home', path: '/' },
-        { name: 'Floor Restoration', path: '/floor-restoration' },
+        { name: 'Floor Cleaning & Waxing', path: '/floor-restoration' },
       ]),
     ],
   },
@@ -431,24 +410,6 @@ export const routeSeoData: Record<string, RouteSeoData> = {
       breadcrumbs([
         { name: 'Home', path: '/' },
         { name: 'Post-Construction Cleaning', path: '/post-construction-cleaning' },
-      ]),
-    ],
-  },
-  '/packages': {
-    path: '/packages',
-    title: 'Cleaning Packages',
-    description:
-      'Explore NKP Cleaners cleaning packages in Sri Lanka. Deep cleaning, floor restoration, post-construction packages, and upholstery cleaning.',
-    keywords:
-      'cleaning packages, deep cleaning packages, floor restoration packages, post construction cleaning packages, Sri Lanka, NKP Cleaners',
-    schemas: [
-      serviceSchema(
-        'Cleaning Packages',
-        'Structured cleaning packages including deep cleaning, floor restoration, post-construction cleaning, and upholstery cleaning.',
-      ),
-      breadcrumbs([
-        { name: 'Home', path: '/' },
-        { name: 'Packages', path: '/packages' },
       ]),
     ],
   },

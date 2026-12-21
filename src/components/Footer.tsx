@@ -12,7 +12,7 @@ export function Footer() {
   return (
     <footer className="bg-brand-dark border-t border-white/5">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10">
           {/* Brand */}
           <div>
             <div className="flex items-center gap-3 mb-4">
@@ -55,7 +55,7 @@ export function Footer() {
                   to="/services"
                   className="text-gray-400 hover:text-brand-primary text-sm transition-colors">
 
-                  All Services
+                  Services & Pricing
                 </Link>
               </li>
               <li>
@@ -68,42 +68,10 @@ export function Footer() {
               </li>
               <li>
                 <Link
-                  to="/office-cleaning"
-                  className="text-gray-400 hover:text-brand-primary text-sm transition-colors">
-
-                  Office Cleaning
-                </Link>
-              </li>
-              <li>
-                <Link
                   to="/home-cleaning"
                   className="text-gray-400 hover:text-brand-primary text-sm transition-colors">
 
-                  Home Cleaning
-                </Link>
-              </li>
-              <li>
-                <Link
-                  to="/pressure-washing"
-                  className="text-gray-400 hover:text-brand-primary text-sm transition-colors">
-
-                  Pressure Washing
-                </Link>
-              </li>
-              <li>
-                <Link
-                  to="/sofa-mattress-cleaning"
-                  className="text-gray-400 hover:text-brand-primary text-sm transition-colors">
-
-                  Sofa & Mattress Cleaning
-                </Link>
-              </li>
-              <li>
-                <Link
-                  to="/carpet-cleaning"
-                  className="text-gray-400 hover:text-brand-primary text-sm transition-colors">
-
-                  Carpet Cleaning
+                  House & Apartment Deep Cleaning
                 </Link>
               </li>
               <li>
@@ -114,23 +82,6 @@ export function Footer() {
                   Contact Us
                 </Link>
               </li>
-            </ul>
-          </div>
-
-          {/* Services */}
-          <div>
-            <h3 className="text-white font-heading font-semibold text-sm uppercase tracking-wider mb-5">
-              Our Services
-            </h3>
-            <ul className="space-y-3">
-              <li className="text-gray-400 text-sm">Residential Cleaning</li>
-              <li className="text-gray-400 text-sm">Commercial Cleaning</li>
-              <li className="text-gray-400 text-sm">Industrial Cleaning</li>
-              <li className="text-gray-400 text-sm">Carpet & Sofa Cleaning</li>
-              <li className="text-gray-400 text-sm">
-                Post-Construction Cleaning
-              </li>
-              <li className="text-gray-400 text-sm">Green Cleaning</li>
             </ul>
           </div>
 

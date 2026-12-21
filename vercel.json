@@ -1,6 +1,11 @@
 {
   "redirects": [
     {
+      "source": "/packages",
+      "destination": "/home-cleaning",
+      "permanent": true
+    },
+    {
       "source": "/service-areas/bandagama",
       "destination": "/service-areas/bandaragama",
       "permanent": true

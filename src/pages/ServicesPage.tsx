@@ -285,17 +285,17 @@ export function ServicesPage() {
 
 
       <HeroSection
-        title={activeCategory ? activeCategory.label : 'Our Cleaning Services'}
+        title={activeCategory ? activeCategory.label : 'Services & Pricing'}
         subtitle={
         activeCategory ?
         activeCategory.description :
-        'Comprehensive cleaning solutions for every space. From homes to factories, we deliver professional results every time.'
+        'Choose whole-home deep cleaning or the specific item or area you need cleaned.'
         }
         backgroundVariant="minimal" />
 
 
-      {!activeCategory && <ServicePricing services={['recovery', 'sofa', 'carpet', 'pressure', 'floor', 'pantry', 'glass', 'waxing', 'washroom']} />}
-
+      {activeCategory && (
+        <>
       {/* Category Selector */}
       <section className="bg-white py-12 border-b border-gray-100">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -340,6 +340,9 @@ export function ServicesPage() {
       </section>
 
       {/* Sub-services or Overview */}
+        </>
+      )}
+
       <AnimatePresence mode="wait">
         {activeCategory ?
         <motion.section
@@ -430,90 +433,27 @@ export function ServicesPage() {
             </div>
           </motion.section> :
 
-        <motion.section
-          key="overview"
-          initial={{
-            opacity: 0,
-            y: 20
-          }}
-          animate={{
-            opacity: 1,
-            y: 0
-          }}
-          exit={{
-            opacity: 0,
-            y: -20
-          }}
-          transition={{
-            duration: 0.3
-          }}
-          className="bg-gray-50 py-16">
-
-            <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-              <div className="text-center mb-12">
-                <h2 className="font-heading text-2xl md:text-3xl font-bold text-gray-900 mb-3">
-                  Choose a Service Category
-                </h2>
-                <p className="text-gray-600 max-w-xl mx-auto">
-                  Select a category above to explore our sub-services, or browse
-                  the overview below.
+        <div key="catalog">
+          <section className="bg-white py-10">
+            <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+              <div className="rounded-2xl border border-blue-100 bg-blue-50 p-6 sm:p-8">
+                <h2 className="font-heading text-2xl font-bold text-gray-900">House &amp; Apartment Deep Cleaning</h2>
+                <p className="mt-2 max-w-2xl text-gray-700">
+                  Compare options for lived-in homes, long-vacant homes and properties after building or renovation.
                 </p>
-              </div>
-
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-                {categories.map((cat, index) => {
-                const Icon = cat.icon;
-                return (
-                  <motion.div
-                    key={cat.slug}
-                    initial={{
-                      opacity: 0,
-                      y: 20
-                    }}
-                    animate={{
-                      opacity: 1,
-                      y: 0
-                    }}
-                    transition={{
-                      duration: 0.3,
-                      delay: index * 0.08
-                    }}>
-
-                      <Link
-                      to={`/services/${cat.slug}`}
-                      className="block bg-white rounded-2xl p-8 border border-gray-100 hover:border-brand-primary/20 hover:shadow-lg transition-all group">
-
-                        <div className="flex items-start gap-5">
-                          <div className="w-14 h-14 bg-brand-primary/10 rounded-xl flex items-center justify-center shrink-0 group-hover:bg-brand-primary group-hover:text-white transition-colors">
-                            <Icon className="w-7 h-7 text-brand-primary group-hover:text-white transition-colors" />
-                          </div>
-                          <div className="flex-1">
-                            <h3 className="font-heading font-bold text-gray-900 text-xl mb-2 group-hover:text-brand-primary transition-colors">
-                              {cat.label}
-                            </h3>
-                            <p className="text-gray-600 text-sm leading-relaxed mb-4">
-                              {cat.description}
-                            </p>
-                            <div className="flex flex-wrap gap-2">
-                              {cat.subServices.map((sub) =>
-                            <span
-                              key={sub.title}
-                              className="text-xs bg-gray-100 text-gray-600 px-2.5 py-1 rounded-full">
-
-                                  {sub.title}
-                                </span>
-                            )}
-                            </div>
-                          </div>
-                          <ChevronRightIcon className="w-5 h-5 text-gray-400 group-hover:text-brand-primary shrink-0 mt-1 transition-colors" />
-                        </div>
-                      </Link>
-                    </motion.div>);
-
-              })}
+                <Link to="/home-cleaning" className="mt-4 inline-block font-semibold text-brand-primary underline">
+                  Compare cleaning packages
+                </Link>
               </div>
             </div>
-          </motion.section>
+          </section>
+          <ServicePricing
+            id="individual-services"
+            heading="Individual Cleaning Services"
+            services={['sofa', 'carpet', 'pressure', 'floor', 'pantry', 'glass', 'waxing', 'washroom']}
+            directory
+          />
+        </div>
         }
       </AnimatePresence>
 
