@@ -1,4 +1,5 @@
-import { ServicePricing, largeJobPrice, smallJobQuote } from '../components/ServicePricing';
+import { ServicePricing } from '../components/ServicePricing';
+import { largeJobPrice, smallJobQuote } from '../utils/packagePricing';
 import { motion } from 'framer-motion';
 import type { LucideIcon } from 'lucide-react';
 import {

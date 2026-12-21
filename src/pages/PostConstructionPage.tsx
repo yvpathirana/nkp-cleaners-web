@@ -1,4 +1,4 @@
-import { largeJobPrice, smallJobQuote } from '../components/ServicePricing';
+import { largeJobPrice, smallJobQuote } from '../utils/packagePricing';
 import { motion } from 'framer-motion';
 import {
   CheckCircleIcon,
@@ -157,7 +157,7 @@ export function PostConstructionPage() {
               </li>
               <li className="flex items-start gap-2">
                 <span className="text-brand-primary mt-1">•</span>
-                Heavy construction debris or extremely severe paint/cement contamination may require a site inspection before final confirmation.
+                Heavy paint splashes may increase the price. Cement buildup, stubborn adhesive or heavy debris may require a site inspection and a separate quote. Furniture cleaning is not included. Paint and hard-water stain removal from glass are quoted separately.
               </li>
               <li className="flex items-start gap-2">
                 <span className="text-brand-primary mt-1">•</span>

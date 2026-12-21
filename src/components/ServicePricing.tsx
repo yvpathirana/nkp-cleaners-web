@@ -1,9 +1,5 @@
 import { Link } from 'react-router-dom';
 
-const largeJobCutoff = '2,000 sq. ft.';
-export const largeJobPrice = (rate: number) => `From Rs. ${rate} per sq. ft. for jobs over ${largeJobCutoff}`;
-export const smallJobQuote = `${largeJobCutoff} or less: One fixed quote based on the package, site condition and work required.`;
-
 const pricing = {
   recovery: ['Intensive Home Recovery Cleaning', 'From Rs. 45 per sq. ft. · Minimum service charge: Rs. 30,000', 'For long-vacant homes or heavy buildup. Includes the Premium Deep Clean + Floor Wash scope with extra cleaning effort. Send your location, approximate floor area and photos of the rooms that need the most attention.'],
   sofa: ['Sofa & Mattress Shampooing', 'Minimum service charge: Rs. 22,000', 'The total depends on the size, condition and staining. Send photos of each sofa and mattress, including stains, the number of seats per sofa or mattress sizes, and your location.'],
