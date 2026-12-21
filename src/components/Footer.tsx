@@ -71,7 +71,7 @@ export function Footer() {
                   to="/home-cleaning"
                   className="text-gray-400 hover:text-brand-primary text-sm transition-colors">
 
-                  Cleaning Packages
+                  House & Apartment Deep Cleaning
                 </Link>
               </li>
               <li>
