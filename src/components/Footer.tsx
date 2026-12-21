@@ -55,7 +55,7 @@ export function Footer() {
                   to="/services"
                   className="text-gray-400 hover:text-brand-primary text-sm transition-colors">
 
-                  All Services
+                  Services & Pricing
                 </Link>
               </li>
               <li>
