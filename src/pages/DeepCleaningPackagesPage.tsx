@@ -154,14 +154,14 @@ export function DeepCleaningPackagesPage() {
               badge="Site Inspection Required"
               features={[
                 'Everything in Package 2',
-                'Detailed cleaning of corners, edges and skirting boards',
-                'Detailed cleaning of door frames, handles and hinges',
-                'Detailed cleaning of window frames and tracks',
-                'Detailed cleaning of furniture exteriors and crevices',
-                'Detailed kitchen surface and cupboard exterior cleaning',
-                'Detailed washroom cleaning, including fittings and accessible grout lines',
-                'Detailed floor scrubbing and edge cleaning',
-                'Sofa, mattress and upholstery shampooing',
+                'Dedicated brush cleaning of corners, edges and skirting boards',
+                'Detailed cleaning of door frames, handles, hinges and window tracks',
+                'Removal of small, safely removable paint marks and residue from glass',
+                'Interior cleaning of safely detachable light covers',
+                'Detailed cleaning of furniture exteriors, gaps and joints',
+                'Targeted scrubbing of stubborn removable buildup in kitchens, washrooms and floors',
+                'Detailed kitchen cupboard exterior cleaning and accessible washroom grout cleaning',
+                'Sofa, mattress and suitable upholstery shampooing',
                 'Supervisor-led final inspection',
                 'Final pricing determined by our supervisor after a site inspection'
               ]}
@@ -176,24 +176,36 @@ export function DeepCleaningPackagesPage() {
             className="mt-10 bg-blue-50 border border-blue-100 rounded-2xl p-6 md:p-8"
           >
             <h3 className="font-heading font-semibold text-gray-900 text-center mb-4">
-              General Notes
+              Important Notes
             </h3>
-            <ul className="space-y-2 text-gray-700 text-sm md:text-base leading-relaxed max-w-3xl mx-auto">
-              <li className="flex items-start gap-2">
-                <span className="text-brand-primary mt-1">•</span>
-                Packages 1–3: {smallJobQuote}
+            <ul className="space-y-4 text-gray-700 text-sm md:text-base leading-relaxed max-w-3xl mx-auto">
+              <li>
+                <strong className="text-gray-900">Standard cleaning (Packages 1–3):</strong>{' '}
+                Surface wiping, vacuuming of accessible gaps and standard scrubbing in kitchens and washrooms are included. Additional brush detailing is performed only if time permits and is not guaranteed.
               </li>
-              <li className="flex items-start gap-2">
-                <span className="text-brand-primary mt-1">•</span>
-                Specialized stain removal, hard-water stain removal, paint and adhesive removal, scratch repairs and cupboard interior cleaning are quoted separately.
+              <li>
+                <strong className="text-gray-900">Window glass:</strong>{' '}
+                Professional glass washing and squeegee cleaning are included. Minor, easily removable paint marks and residue are addressed under Packages 1–3 only if time permits. Package 4 includes targeted removal where safe.
               </li>
-              <li className="flex items-start gap-2">
-                <span className="text-brand-primary mt-1">•</span>
-                Final pricing may vary based on the condition of the property. Package 4 requires a supervisor’s site inspection before the quotation is finalized.
+              <li>
+                <strong className="text-gray-900">Extensive glass areas:</strong>{' '}
+                Properties with unusually large glass areas, old hardened paint deposits or full glass scraping requirements are quoted separately based on the additional time and labour required.
               </li>
-              <li className="flex items-start gap-2">
-                <span className="text-brand-primary mt-1">•</span>
-                Please send your location, approximate floor area, preferred package and a few photos or videos. For Package 4, request a supervisor’s visit. We’ll confirm one total before booking, including standard transport within our service area.
+              <li>
+                <strong className="text-gray-900">Specialist services:</strong>{' '}
+                Hard water stain removal, extensive paint and adhesive removal, specialist stain removal, scratch repairs and pantry cupboard interior cleaning are quoted separately. Permanent stains, discoloration and surface damage may remain after cleaning.
+              </li>
+              <li>
+                <strong className="text-gray-900">Light fittings:</strong>{' '}
+                Packages 1–3 cover exterior cleaning only. Package 4 includes cleaning inside safely detachable covers with power isolated. Electrical wiring work is not included.
+              </li>
+              <li>
+                <strong className="text-gray-900">Pricing:</strong>{' '}
+                Packages 1–3: {smallJobQuote} Final pricing may vary based on property condition and work required. Package 4 requires a supervisor’s site inspection before the quotation is finalized.
+              </li>
+              <li>
+                <strong className="text-gray-900">To get a quote:</strong>{' '}
+                Please send your location, approximate floor area, preferred package and a few photos or videos, especially of large glass areas or heavy buildup. For Package 4, request a supervisor’s visit. We’ll confirm one total before booking, including standard transport within our service area.
               </li>
             </ul>
           </motion.div>
