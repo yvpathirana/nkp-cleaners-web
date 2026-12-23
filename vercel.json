@@ -1,6 +1,11 @@
 {
   "redirects": [
     {
+      "source": "/internal",
+      "destination": "https://nkp-staff-portal.pages.dev/",
+      "permanent": false
+    },
+    {
       "source": "/packages",
       "destination": "/home-cleaning",
       "permanent": true
