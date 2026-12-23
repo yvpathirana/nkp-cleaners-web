@@ -363,13 +363,13 @@ export const routeSeoData: Record<string, RouteSeoData> = {
     path: '/deep-cleaning-packages',
     title: 'Deep Cleaning Packages',
     description:
-      'Choose from Essential, Premium, or Steam & High-Touch Cleaning deep cleaning packages by NKP Cleaners in Sri Lanka.',
+      'Compare Essential, Premium, Steam & High-Touch Cleaning and Precision Home Detailing packages from NKP Cleaners in Sri Lanka.',
     keywords:
-      'deep cleaning packages, home deep cleaning, sanitization cleaning, Sri Lanka, NKP Cleaners',
+      'deep cleaning packages, home deep cleaning, home detailing, upholstery shampooing, Sri Lanka, NKP Cleaners',
     schemas: [
       serviceSchema(
         'Deep Cleaning Packages',
-        'Essential, Premium, and Steam & High-Touch Cleaning deep cleaning packages.',
+        'Essential, Premium, Steam & High-Touch Cleaning and Precision Home Detailing deep cleaning packages.',
       ),
       breadcrumbs([
         { name: 'Home', path: '/' },

@@ -10,7 +10,8 @@ import {
   DropletIcon,
   SprayCanIcon,
   ThermometerIcon,
-  BedDoubleIcon
+  BedDoubleIcon,
+  GemIcon
 } from 'lucide-react';
 import { SEOHead } from '../components/SEOHead';
 import { routeSeoData } from '../seo/seoConfig';
@@ -78,7 +79,7 @@ export function DeepCleaningPackagesPage() {
 
       <HeroSection
         title="Deep Cleaning Packages"
-        subtitle="Choose the level of care your space needs. Our deep cleaning packages are designed for complete hygiene, enhanced floor care, and steam and high-touch cleaning."
+        subtitle="Choose the level of care your space needs. Our deep cleaning packages are designed for enhanced home hygiene, full floor washing, steam and high-touch cleaning, and meticulous home detailing."
         showBookingButtons
         backgroundVariant="gradient"
       />
@@ -99,12 +100,11 @@ export function DeepCleaningPackagesPage() {
               Our Deep Cleaning Packages
             </h2>
             <p className="text-gray-600 text-lg max-w-2xl mx-auto">
-              Every package builds on the previous one, so you get more coverage,
-              deeper cleaning, and higher hygiene standards.
+              Choose the cleaning scope that suits your home, from essential cleaning to detailed surfaces and upholstery shampooing.
             </p>
           </motion.div>
 
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-6 lg:gap-8">
+          <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-4 gap-6 lg:gap-8">
             <CleaningPackage
               icon={HomeIcon}
               title="Package 1"
@@ -146,6 +146,26 @@ export function DeepCleaningPackagesPage() {
                 'High-temperature floor cleaning on suitable surfaces'
               ]}
             />
+            <CleaningPackage
+              icon={GemIcon}
+              title="Package 4"
+              subtitle="Precision Home Detailing"
+              price="From Rs. 80 per sq. ft."
+              badge="Site Inspection Required"
+              features={[
+                'Everything in Package 2',
+                'Detailed cleaning of corners, edges and skirting boards',
+                'Detailed cleaning of door frames, handles and hinges',
+                'Detailed cleaning of window frames and tracks',
+                'Detailed cleaning of furniture exteriors and crevices',
+                'Detailed kitchen surface and cupboard exterior cleaning',
+                'Detailed washroom cleaning, including fittings and accessible grout lines',
+                'Detailed floor scrubbing and edge cleaning',
+                'Sofa, mattress and upholstery shampooing',
+                'Supervisor-led final inspection',
+                'Final pricing determined by our supervisor after a site inspection'
+              ]}
+            />
           </div>
 
           <motion.div
@@ -161,19 +181,19 @@ export function DeepCleaningPackagesPage() {
             <ul className="space-y-2 text-gray-700 text-sm md:text-base leading-relaxed max-w-3xl mx-auto">
               <li className="flex items-start gap-2">
                 <span className="text-brand-primary mt-1">•</span>
-                {smallJobQuote}
+                Packages 1–3: {smallJobQuote}
               </li>
               <li className="flex items-start gap-2">
                 <span className="text-brand-primary mt-1">•</span>
-                Hard-water stains on glass are quoted separately. Heavy stains or specialized cleaning may require a site inspection.
+                Specialized stain removal, hard-water stain removal, paint and adhesive removal, scratch repairs and cupboard interior cleaning are quoted separately.
               </li>
               <li className="flex items-start gap-2">
                 <span className="text-brand-primary mt-1">•</span>
-                Final pricing may vary based on the condition of the property.
+                Final pricing may vary based on the condition of the property. Package 4 requires a supervisor’s site inspection before the quotation is finalized.
               </li>
               <li className="flex items-start gap-2">
                 <span className="text-brand-primary mt-1">•</span>
-                Please send your location, approximate floor area and a few photos. We’ll confirm one total before booking, including standard transport within our service area.
+                Please send your location, approximate floor area, preferred package and a few photos or videos. For Package 4, request a supervisor’s visit. We’ll confirm one total before booking, including standard transport within our service area.
               </li>
             </ul>
           </motion.div>
@@ -194,7 +214,7 @@ export function DeepCleaningPackagesPage() {
               Frequently Paired With Deep Cleaning
             </h2>
             <p className="text-gray-600 text-lg max-w-2xl mx-auto">
-              Combine your deep clean with these services for a completely refreshed space.
+              Additional services can be requested where they are not already included in your selected package.
             </p>
           </motion.div>
 
